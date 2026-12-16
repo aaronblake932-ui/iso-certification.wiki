@@ -2,7 +2,7 @@
 <body>
 <!--StartFragment--><p dir="ltr">Big projects feel manageable once they are broken into phases. Certification is no different. Looked at all at once, it can seem like a pile of documents, audits and unfamiliar terms. Looked at in order, it is a short series of clear stages, each with its own purpose, its own inputs and a result that feeds the next stage. Seeing the path before you start removes much of the uncertainty.</p>
 
-<p dir="ltr">Integrated Assessment Services (IAS) guides organisations through that path for [**ISO Certification**](https://iasiso-gulf.com/KW/iso-certification/) in Kuwait. It audits the management system against the requested standard and issues the certificate, drawing on twenty years of experience and more than 300 empanelled auditors. This roadmap lays out the phases in the order an organisation meets them.</p>
+<p dir="ltr">Integrated Assessment Services (IAS) guides organisations through that path for ISO Certification(https://iasiso-gulf.com/KW/iso-certification/) in Kuwait. It audits the management system against the requested standard and issues the certificate, drawing on twenty years of experience and more than 300 empanelled auditors. This roadmap lays out the phases in the order an organisation meets them.</p>
 
 <h2 dir="ltr">Phase 1: Define the Scope</h2>
 
@@ -68,19 +68,10 @@
 
 <p dir="ltr">All of this can be done without on-site visits. The organisation submits an online application and names the standards it wants. After review, audit dates for both stages are fixed, and audits are held through video conferencing with information exchanged over the internet. The certificate is issued on successful completion, and the same process works across different standards.</p>
 
-<h2 dir="ltr">What the Roadmap Delivers</h2>
-
-<div dir="ltr">
-For the organisation | For the individual
--- | --
-International recognition | Clear responsibilities
-Eligibility for more contracts | Consistent procedures
-Cost savings and better performance | Less rework and confusion
-
 </div>
 
 <h2 dir="ltr">Conclusion</h2>
 
 <p dir="ltr">Following this roadmap, you will know what each phase asks for, what it produces and how it leads to the next, from choosing standards to holding the certificate. That is helpful because it lets you plan your time and records realistically, avoid surprises during the audit, and approach certification as a structured project that leaves your organisation with stronger processes, better performance and wider recognition.</p><!--EndFragment-->
 </body>
-</html>[iso certification](url)
+</html>
