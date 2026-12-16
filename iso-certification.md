@@ -2,7 +2,7 @@
 <body>
 <!--StartFragment--><p dir="ltr">Big projects feel manageable once they are broken into phases. Certification is no different. Looked at all at once, it can seem like a pile of documents, audits and unfamiliar terms. Looked at in order, it is a short series of clear stages, each with its own purpose, its own inputs and a result that feeds the next stage. Seeing the path before you start removes much of the uncertainty.</p>
 
-<p dir="ltr">Integrated Assessment Services (IAS) guides organisations through that path for [ISO Certification](https://iasiso-gulf.com/KW/iso-certification/) in Kuwait. It audits the management system against the requested standard and issues the certificate, drawing on twenty years of experience and more than 300 empanelled auditors. This roadmap lays out the phases in the order an organisation meets them.</p>
+<p dir="ltr">Integrated Assessment Services (IAS) guides organisations through that path for [**ISO Certification**](https://iasiso-gulf.com/KW/iso-certification/) in Kuwait. It audits the management system against the requested standard and issues the certificate, drawing on twenty years of experience and more than 300 empanelled auditors. This roadmap lays out the phases in the order an organisation meets them.</p>
 
 <h2 dir="ltr">Phase 1: Define the Scope</h2>
 
